@@ -1,0 +1,112 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    
+    background-image: url("assets/cyfi.png");
+    background-size: cover;
+}
+#music-controls{
+    position: fixed;
+    top: 14px;
+    right: 14px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 10px;
+    border: 1px solid rgba(0, 255, 255, 0.65);
+    border-radius: 24px;
+    background: rgba(0, 0, 0, 0.7);
+}
+#music-toggle{
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: cyan;
+    font-size: 19px;
+    cursor: pointer;
+}
+#music-volume{
+    width: 82px;
+    accent-color: cyan;
+    cursor: pointer;
+}
+h1{color: cyan;
+    text-align: center;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-shadow: 2px 2px 4px rgb(108, 48, 163);
+}
+#game-container{
+    /*text-align: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+ #gameboard{
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    border: 20px solid darkturquoise;
+    border-radius: 30px; 
+   box-shadow: 6px 6px 2px rgb(15, 69, 141)
+}
+.cell{
+    border: 2px solid black;
+    background-color: rgb(240, 49, 81);
+    border-radius: 15px;
+    cursor: pointer; 
+    font-size: 48px;
+    display: flex;
+    box-shadow: rgb(8, 165, 68) 50px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 3px 3px 0px rgb(30, 219, 78);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.cell:hover{
+    transform: scale(1.08);
+    box-shadow:
+        0 0 8px rgba(255, 255, 255, 0.9),
+        0 0 16px rgb(30, 219, 78),
+        3px 3px 0px rgb(30, 219, 78);
+    filter: brightness(1.12);
+}
+#reset{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 60px;
+    box-shadow: 3px 3px 0px rgb(139, 250, 139)
+
+   
+}
+#status{
+    margin-top: 10px;
+    font-size: 70px;
+    font-family: "jetbrains mono",;
+    color: rgb(221, 15, 129);
+    text-shadow: 2px 2px 4px rgb(11, 155, 11);
+}
+@media (max-width: 480px){
+    #music-controls{
+        top: 8px;
+        right: 8px;
+    }
+
+    #music-volume{
+        width: 64px;
+    }
+}
+/*#currentplayer{
+    margin-top: 15px;
+    font-size: 50px;
+    color: rgb(253, 102, 2);
+    font-weight: bold;
+    text-shadow: 12px 4px 0px rgb(255, 238, 0);
+}
